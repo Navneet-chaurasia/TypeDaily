@@ -1,0 +1,17 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TypeDaily</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data: blob:">
+<style>/*FONTS*/
+/*CSS*/</style></head><body>
+<canvas id="stage" aria-label="3D typewriter. Type on your keyboard to use it."></canvas>
+<header><button id="bMachine" class="machine" title="Choose a typewriter"><b id="mName"></b><small id="mAfter"></small></button>
+<nav><button id="bLib">My pages</button><button id="bNext" title="Pull this sheet and roll in a fresh one">New sheet</button><button id="bDone" class="pri">Finish &amp; save</button></nav></header>
+<footer><div class="grp" id="views" role="group" aria-label="Camera"></div>
+<div class="grp"><label>Ribbon <select id="sInk"></select></label><label>Paper <select id="sPaper"></select></label><label>Spacing <select id="sSpace"><option value="1">1</option><option value="1.5">1½</option><option value="2">2</option></select></label></div>
+<div class="grp"><label><input type="checkbox" id="cAuto"> Auto return</label><label title="Hit two keys at once and the typebars tangle"><input type="checkbox" id="cJam"> Jams</label><label>Sound <input type="range" id="rVol" min="0" max="1.2" step=".05"></label><button id="bHelp" aria-label="Controls">?</button></div></footer>
+<div id="toast" role="status"></div>
+<dialog id="dMachine"><div class="dh"><h2>Choose a typewriter</h2><button data-close aria-label="Close">✕</button></div><div id="mGrid"></div></dialog>
+<dialog id="dLib"><div class="dh"><h2>My pages</h2><button data-close aria-label="Close">✕</button></div><p class="note">Saved in this browser only. Download anything you can’t afford to lose.</p><div id="lGrid"></div></dialog>
+<dialog id="dView"><div class="dh"><input id="vTitle" maxlength="80" aria-label="Title"><button data-close aria-label="Close">✕</button></div><div class="vw"><div id="vPages"></div><aside><p id="vMeta"></p>
+<button id="xShare" class="pri" autofocus>Share image…</button><button id="xCopy">Copy image</button><button id="xCard">Download social card</button><button id="xImg">Download page image</button><button id="xPdf">Download PDF</button><button id="xText">Copy text</button><hr><button id="xOpen">Continue typing</button><button id="xNew">Start a new document</button><button id="xDel" class="danger">Delete</button></aside></div></dialog>
+<dialog id="dHelp"><div class="dh"><h2>Controls</h2><button data-close aria-label="Close">✕</button></div><table><tr><td>Any key</td><td>Strikes that letter. You can also click the 3D keys.</td></tr><tr><td>Enter</td><td>Carriage return (or click the lever)</td></tr><tr><td>Backspace</td><td>Moves back one space. It doesn’t erase: type over, like the real thing.</td></tr><tr><td>Delete</td><td>Back up and cover with correction tape</td></tr><tr><td>Tab, Caps Lock</td><td>Tab stop, shift lock</td></tr><tr><td>↑ ↓</td><td>Roll the platen half a line (or scroll over a knob)</td></tr><tr><td>← →</td><td>Move the carriage</td></tr><tr><td>Esc</td><td>Untangle jammed typebars, or release the margin</td></tr><tr><td>Drag, scroll</td><td>Orbit and zoom</td></tr></table></dialog>
+<script>/*JS*/</script></body></html>

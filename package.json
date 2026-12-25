@@ -1,0 +1,5 @@
+{ "name": "typedaily", "private": true, "version": "1.0.0", "type": "module",
+  "scripts": { "build": "node build.mjs", "test": "node tests/e2e.mjs" },
+  "engines": { "node": ">=20.19" },
+  "dependencies": { "three": "^0.188.0" },
+  "devDependencies": { "rolldown": "*", "playwright-core": "^1.66.1" } }
